@@ -1,0 +1,911 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "https://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR">
+<head>
+<meta http-equiv="Content-Type" content="text/xhtml;charset=UTF-8"/>
+<meta http-equiv="X-UA-Compatible" content="IE=11"/>
+<meta name="generator" content="Doxygen 1.9.8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>BasicLogic: Referência do Arquivo bl.c</title>
+<link href="tabs.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="jquery.js"></script>
+<script type="text/javascript" src="dynsections.js"></script>
+<link href="navtree.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="resize.js"></script>
+<script type="text/javascript" src="navtreedata.js"></script>
+<script type="text/javascript" src="navtree.js"></script>
+<link href="search/search.css" rel="stylesheet" type="text/css"/>
+<script type="text/javascript" src="search/searchdata.js"></script>
+<script type="text/javascript" src="search/search.js"></script>
+<link href="doxygen.css" rel="stylesheet" type="text/css" />
+</head>
+<body>
+<div id="top"><!-- do not remove this div, it is closed by doxygen! -->
+<div id="titlearea">
+<table cellspacing="0" cellpadding="0">
+ <tbody>
+ <tr id="projectrow">
+  <td id="projectalign">
+   <div id="projectname">BasicLogic<span id="projectnumber">&#160;1.0</span>
+   </div>
+   <div id="projectbrief">Biblioteca de lógica booleana: tabelas-verdade e operadores lógicos em C</div>
+  </td>
+ </tr>
+ </tbody>
+</table>
+</div>
+<!-- end header part -->
+<!-- Gerado por Doxygen 1.9.8 -->
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+var searchBox = new SearchBox("searchBox", "search/",'.html');
+/* @license-end */
+</script>
+<script type="text/javascript" src="menudata.js"></script>
+<script type="text/javascript" src="menu.js"></script>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(function() {
+  initMenu('',true,false,'search.php','Busca');
+  $(document).ready(function() { init_search(); });
+});
+/* @license-end */
+</script>
+<div id="main-nav"></div>
+</div><!-- top -->
+<div id="side-nav" class="ui-resizable side-nav-resizable">
+  <div id="nav-tree">
+    <div id="nav-tree-contents">
+      <div id="nav-sync" class="sync"></div>
+    </div>
+  </div>
+  <div id="splitbar" style="-moz-user-select:none;" 
+       class="ui-resizable-handle">
+  </div>
+</div>
+<script type="text/javascript">
+/* @license magnet:?xt=urn:btih:d3d9a9a6595521f9666a5e94cc830dab83b65699&amp;dn=expat.txt MIT */
+$(document).ready(function(){initNavTree('bl_8c.html',''); initResizable(); });
+/* @license-end */
+</script>
+<div id="doc-content">
+<!-- window showing the filter options -->
+<div id="MSearchSelectWindow"
+     onmouseover="return searchBox.OnSearchSelectShow()"
+     onmouseout="return searchBox.OnSearchSelectHide()"
+     onkeydown="return searchBox.OnSearchSelectKey(event)">
+</div>
+
+<!-- iframe showing the search results (closed by default) -->
+<div id="MSearchResultsWindow">
+<div id="MSearchResults">
+<div class="SRPage">
+<div id="SRIndex">
+<div id="SRResults"></div>
+<div class="SRStatus" id="Loading">Carregando...</div>
+<div class="SRStatus" id="Searching">Procurando...</div>
+<div class="SRStatus" id="NoMatches">Nenhuma entrada encontrado</div>
+</div>
+</div>
+</div>
+</div>
+
+<div class="header">
+  <div class="summary">
+<a href="#func-members">Funções</a>  </div>
+  <div class="headertitle"><div class="title">Referência do Arquivo bl.c</div></div>
+</div><!--header-->
+<div class="contents">
+
+<p>Implementação da biblioteca de lógica booleana (veja <a class="el" href="bl_8h.html" title="Biblioteca de lógica booleana baseada em tabelas-verdade.">bl.h</a>).  
+<a href="#details">Mais...</a></p>
+<div class="textblock"><code>#include &lt;stdio.h&gt;</code><br />
+<code>#include &lt;stdlib.h&gt;</code><br />
+<code>#include &quot;<a class="el" href="bl_8h_source.html">bl.h</a>&quot;</code><br />
+</div>
+<p><a href="bl_8c_source.html">Ir para o código-fonte desse arquivo.</a></p>
+<table class="memberdecls">
+<tr class="heading"><td colspan="2"><h2 class="groupheader"><a id="func-members" name="func-members"></a>
+Funções</h2></td></tr>
+<tr class="memitem:a2fcac70a96ab04bdd5570d50e6970609" id="r_a2fcac70a96ab04bdd5570d50e6970609"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a2fcac70a96ab04bdd5570d50e6970609">potencia</a> (int n)</td></tr>
+<tr class="memdesc:a2fcac70a96ab04bdd5570d50e6970609"><td class="mdescLeft">&#160;</td><td class="mdescRight">Calcula 2 elevado a <code>n</code>.  <br /></td></tr>
+<tr class="separator:a2fcac70a96ab04bdd5570d50e6970609"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a15d53a550d01a7a986f1e491c70b1537" id="r_a15d53a550d01a7a986f1e491c70b1537"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a15d53a550d01a7a986f1e491c70b1537">bl_numbers_lines</a> (struct <a class="el" href="structlist__tables.html">list_tables</a> *l)</td></tr>
+<tr class="memdesc:a15d53a550d01a7a986f1e491c70b1537"><td class="mdescLeft">&#160;</td><td class="mdescRight">Retorna o número de linhas da tabela-verdade da lista.  <br /></td></tr>
+<tr class="separator:a15d53a550d01a7a986f1e491c70b1537"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae8a1035634bce49b3404d0cc8651c62d" id="r_ae8a1035634bce49b3404d0cc8651c62d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#ae8a1035634bce49b3404d0cc8651c62d">bl_print_table</a> (int *t, int tamanho)</td></tr>
+<tr class="memdesc:ae8a1035634bce49b3404d0cc8651c62d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imprime uma coluna, um valor por linha, seguida de um separador.  <br /></td></tr>
+<tr class="separator:ae8a1035634bce49b3404d0cc8651c62d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ad4c66caa1ac1badfb0e4b732d48f173c" id="r_ad4c66caa1ac1badfb0e4b732d48f173c"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#ad4c66caa1ac1badfb0e4b732d48f173c">negation</a> (int x)</td></tr>
+<tr class="memdesc:ad4c66caa1ac1badfb0e4b732d48f173c"><td class="mdescLeft">&#160;</td><td class="mdescRight">Negação (NÃO).  <br /></td></tr>
+<tr class="separator:ad4c66caa1ac1badfb0e4b732d48f173c"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9d53a622999f6aa6a205823530359d38" id="r_a9d53a622999f6aa6a205823530359d38"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a9d53a622999f6aa6a205823530359d38">bl_conjunction</a> (int x, int y)</td></tr>
+<tr class="memdesc:a9d53a622999f6aa6a205823530359d38"><td class="mdescLeft">&#160;</td><td class="mdescRight">Conjunção (E).  <br /></td></tr>
+<tr class="separator:a9d53a622999f6aa6a205823530359d38"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a8a6d734364818c7fba89cbf67f46383b" id="r_a8a6d734364818c7fba89cbf67f46383b"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a8a6d734364818c7fba89cbf67f46383b">bl_disjunction</a> (int x, int y)</td></tr>
+<tr class="memdesc:a8a6d734364818c7fba89cbf67f46383b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Disjunção (OU).  <br /></td></tr>
+<tr class="separator:a8a6d734364818c7fba89cbf67f46383b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a811fd62fa78d874f4e8c38e59f866460" id="r_a811fd62fa78d874f4e8c38e59f866460"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a811fd62fa78d874f4e8c38e59f866460">implication</a> (int x, int y)</td></tr>
+<tr class="memdesc:a811fd62fa78d874f4e8c38e59f866460"><td class="mdescLeft">&#160;</td><td class="mdescRight">Implicação (<code>x -&gt; y</code>).  <br /></td></tr>
+<tr class="separator:a811fd62fa78d874f4e8c38e59f866460"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a7f6dd6807447656f77d69f116d92de21" id="r_a7f6dd6807447656f77d69f116d92de21"><td class="memItemLeft" align="right" valign="top">int&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a7f6dd6807447656f77d69f116d92de21">bl_biconditional</a> (int x, int y)</td></tr>
+<tr class="memdesc:a7f6dd6807447656f77d69f116d92de21"><td class="mdescLeft">&#160;</td><td class="mdescRight">Bicondicional (<code>x &lt;-&gt; y</code>).  <br /></td></tr>
+<tr class="separator:a7f6dd6807447656f77d69f116d92de21"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a368785d3a0d61964a1acffc5ad977079" id="r_a368785d3a0d61964a1acffc5ad977079"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structtable.html">table</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a368785d3a0d61964a1acffc5ad977079">bl_find_table</a> (struct <a class="el" href="structlist__tables.html">list_tables</a> *l, int index)</td></tr>
+<tr class="memdesc:a368785d3a0d61964a1acffc5ad977079"><td class="mdescLeft">&#160;</td><td class="mdescRight">Procura uma coluna pelo índice.  <br /></td></tr>
+<tr class="separator:a368785d3a0d61964a1acffc5ad977079"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a72596325173bb1c6e2aff6367f94de9b" id="r_a72596325173bb1c6e2aff6367f94de9b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a72596325173bb1c6e2aff6367f94de9b">bl_print_table_list</a> (struct <a class="el" href="structlist__tables.html">list_tables</a> *l, int numero_linhas)</td></tr>
+<tr class="memdesc:a72596325173bb1c6e2aff6367f94de9b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Imprime todas as colunas da lista lado a lado.  <br /></td></tr>
+<tr class="separator:a72596325173bb1c6e2aff6367f94de9b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:abff81eaa6a1f336394202ba1dc3f1c6d" id="r_abff81eaa6a1f336394202ba1dc3f1c6d"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#abff81eaa6a1f336394202ba1dc3f1c6d">insert_tabela</a> (struct <a class="el" href="structlist__tables.html">list_tables</a> *l, struct <a class="el" href="structtable.html">table</a> *t)</td></tr>
+<tr class="memdesc:abff81eaa6a1f336394202ba1dc3f1c6d"><td class="mdescLeft">&#160;</td><td class="mdescRight">Insere uma coluna no final da lista.  <br /></td></tr>
+<tr class="separator:abff81eaa6a1f336394202ba1dc3f1c6d"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a74b433286a49b2bb3301ee121926b00f" id="r_a74b433286a49b2bb3301ee121926b00f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a74b433286a49b2bb3301ee121926b00f">bl_create_tables</a> (struct <a class="el" href="structlist__tables.html">list_tables</a> *l, int quantidade_tabelas)</td></tr>
+<tr class="memdesc:a74b433286a49b2bb3301ee121926b00f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Cria as colunas das variáveis e a tabela auxiliar.  <br /></td></tr>
+<tr class="separator:a74b433286a49b2bb3301ee121926b00f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a01c03f69f7084b3604021c368859b0d7" id="r_a01c03f69f7084b3604021c368859b0d7"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structtable.html">table</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a01c03f69f7084b3604021c368859b0d7">bl_relation_tables</a> (struct <a class="el" href="structlist__tables.html">list_tables</a> *l, int c1, int c2, int(*f)(int, int), int quantidade_linhas)</td></tr>
+<tr class="memdesc:a01c03f69f7084b3604021c368859b0d7"><td class="mdescLeft">&#160;</td><td class="mdescRight">Aplica um operador binário a duas colunas, linha a linha.  <br /></td></tr>
+<tr class="separator:a01c03f69f7084b3604021c368859b0d7"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a1c0c09935d1de094080db3a9544d368f" id="r_a1c0c09935d1de094080db3a9544d368f"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a1c0c09935d1de094080db3a9544d368f">bl_compare_tables</a> (struct <a class="el" href="structlist__tables.html">list_tables</a> *l, int tamanho)</td></tr>
+<tr class="memdesc:a1c0c09935d1de094080db3a9544d368f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compara todas as colunas da lista em cada linha.  <br /></td></tr>
+<tr class="separator:a1c0c09935d1de094080db3a9544d368f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:aa1863fa125efe9906fd69851929d8bd0" id="r_aa1863fa125efe9906fd69851929d8bd0"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#aa1863fa125efe9906fd69851929d8bd0">bl_compare_tables_choice</a> (struct <a class="el" href="structlist__tables.html">list_tables</a> *l2, int c1, int c2, int numbers_lines)</td></tr>
+<tr class="memdesc:aa1863fa125efe9906fd69851929d8bd0"><td class="mdescLeft">&#160;</td><td class="mdescRight">Compara duas colunas escolhidas, linha a linha.  <br /></td></tr>
+<tr class="separator:aa1863fa125efe9906fd69851929d8bd0"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:ae3ca2a69a90753951102390eaf0dd1d6" id="r_ae3ca2a69a90753951102390eaf0dd1d6"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#ae3ca2a69a90753951102390eaf0dd1d6">bl_stored_table</a> (struct <a class="el" href="structtable.html">table</a> *t, struct <a class="el" href="structlist__tables.html">list_tables</a> *l, int tamanho)</td></tr>
+<tr class="memdesc:ae3ca2a69a90753951102390eaf0dd1d6"><td class="mdescLeft">&#160;</td><td class="mdescRight">Copia uma tabela para o final de uma lista.  <br /></td></tr>
+<tr class="separator:ae3ca2a69a90753951102390eaf0dd1d6"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a71a3e6a220a1179cb72297c1ddf1e67f" id="r_a71a3e6a220a1179cb72297c1ddf1e67f"><td class="memItemLeft" align="right" valign="top">struct <a class="el" href="structtable.html">table</a> *&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a71a3e6a220a1179cb72297c1ddf1e67f">bl_negate_column</a> (struct <a class="el" href="structlist__tables.html">list_tables</a> *l, int c, int numero_linhas)</td></tr>
+<tr class="memdesc:a71a3e6a220a1179cb72297c1ddf1e67f"><td class="mdescLeft">&#160;</td><td class="mdescRight">Nega uma coluna, linha a linha.  <br /></td></tr>
+<tr class="separator:a71a3e6a220a1179cb72297c1ddf1e67f"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a9c64e9cfb64c3c5f9692653af5865c1b" id="r_a9c64e9cfb64c3c5f9692653af5865c1b"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="bl_8c.html#a9c64e9cfb64c3c5f9692653af5865c1b">bl_free_table_list</a> (struct <a class="el" href="structlist__tables.html">list_tables</a> *l)</td></tr>
+<tr class="memdesc:a9c64e9cfb64c3c5f9692653af5865c1b"><td class="mdescLeft">&#160;</td><td class="mdescRight">Libera as colunas da lista e a tabela auxiliar.  <br /></td></tr>
+<tr class="separator:a9c64e9cfb64c3c5f9692653af5865c1b"><td class="memSeparator" colspan="2">&#160;</td></tr>
+</table>
+<a name="details" id="details"></a><h2 class="groupheader">Descrição detalhada</h2>
+<div class="textblock"><p>Implementação da biblioteca de lógica booleana (veja <a class="el" href="bl_8h.html" title="Biblioteca de lógica booleana baseada em tabelas-verdade.">bl.h</a>). </p>
+
+<p class="definition">Definição no arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+</div><h2 class="groupheader">Funções</h2>
+<a id="a7f6dd6807447656f77d69f116d92de21" name="a7f6dd6807447656f77d69f116d92de21"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a7f6dd6807447656f77d69f116d92de21">&#9670;&#160;</a></span>bl_biconditional()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int bl_biconditional </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>y</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Bicondicional (<code>x &lt;-&gt; y</code>). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>Primeiro operando. </td></tr>
+    <tr><td class="paramname">y</td><td>Segundo operando. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se <code>x</code> e <code>y</code> forem iguais; caso contrário, 0. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00061">61</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a1c0c09935d1de094080db3a9544d368f" name="a1c0c09935d1de094080db3a9544d368f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a1c0c09935d1de094080db3a9544d368f">&#9670;&#160;</a></span>bl_compare_tables()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void bl_compare_tables </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tamanho</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Compara todas as colunas da lista em cada linha. </p>
+<p>Imprime os valores da linha e <code>IGUAL</code> se todas as colunas tiverem o mesmo valor naquela linha, ou <code>DIFERENTE</code> caso contrário. Imprime antes uma linha com o tamanho e a quantidade de colunas.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Lista a comparar. </td></tr>
+    <tr><td class="paramname">tamanho</td><td>Número de linhas da tabela-verdade. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00170">170</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="aa1863fa125efe9906fd69851929d8bd0" name="aa1863fa125efe9906fd69851929d8bd0"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#aa1863fa125efe9906fd69851929d8bd0">&#9670;&#160;</a></span>bl_compare_tables_choice()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void bl_compare_tables_choice </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>c1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>c2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>numbers_lines</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Compara duas colunas escolhidas, linha a linha. </p>
+<p>Imprime os dois valores da linha e <code>IGUAL</code> ou <code>DIFERENTE</code>. Útil para verificar equivalência lógica entre duas expressões.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l2</td><td>Lista que contém as colunas. </td></tr>
+    <tr><td class="paramname">c1</td><td>Índice da primeira coluna. </td></tr>
+    <tr><td class="paramname">c2</td><td>Índice da segunda coluna. </td></tr>
+    <tr><td class="paramname">numbers_lines</td><td>Número de linhas da tabela-verdade.</td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section warning"><dt>Aviso</dt><dd>Se algum índice não existir na lista, ocorre acesso a ponteiro nulo. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00201">201</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a9d53a622999f6aa6a205823530359d38" name="a9d53a622999f6aa6a205823530359d38"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9d53a622999f6aa6a205823530359d38">&#9670;&#160;</a></span>bl_conjunction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int bl_conjunction </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>y</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Conjunção (E). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>Primeiro operando. </td></tr>
+    <tr><td class="paramname">y</td><td>Segundo operando. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 somente se <code>x</code> e <code>y</code> forem ambos 1; caso contrário, 0. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00037">37</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a74b433286a49b2bb3301ee121926b00f" name="a74b433286a49b2bb3301ee121926b00f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a74b433286a49b2bb3301ee121926b00f">&#9670;&#160;</a></span>bl_create_tables()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void bl_create_tables </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>quantidade_tabelas</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Cria as colunas das variáveis e a tabela auxiliar. </p>
+<p>Gera <code>quantidade_tabelas</code> colunas de 2^n linhas, com índices 0, 1, 2, ... A primeira coluna tem a primeira metade das linhas em 1 e a segunda em 0; cada coluna seguinte alterna em blocos com metade do tamanho da anterior. Também aloca <code>l-&gt;aux</code> (índice -1) com o mesmo número de linhas.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Lista com <code>first</code> inicializado como <code>NULL</code>. </td></tr>
+    <tr><td class="paramname">quantidade_tabelas</td><td>Número de variáveis (colunas) a gerar. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00112">112</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a8a6d734364818c7fba89cbf67f46383b" name="a8a6d734364818c7fba89cbf67f46383b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a8a6d734364818c7fba89cbf67f46383b">&#9670;&#160;</a></span>bl_disjunction()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int bl_disjunction </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>y</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Disjunção (OU). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>Primeiro operando. </td></tr>
+    <tr><td class="paramname">y</td><td>Segundo operando. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se <code>x</code> ou <code>y</code> for 1; caso contrário, 0. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00045">45</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a368785d3a0d61964a1acffc5ad977079" name="a368785d3a0d61964a1acffc5ad977079"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a368785d3a0d61964a1acffc5ad977079">&#9670;&#160;</a></span>bl_find_table()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">struct <a class="el" href="structtable.html">table</a> * bl_find_table </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>index</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Procura uma coluna pelo índice. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Lista onde procurar. </td></tr>
+    <tr><td class="paramname">index</td><td>Índice da coluna desejada. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para a coluna, ou <code>NULL</code> se não existir na lista.</dd></dl>
+<dl class="section note"><dt>Observação</dt><dd>A tabela auxiliar (<code>aux</code>) não faz parte da lista e não é encontrada. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00069">69</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a9c64e9cfb64c3c5f9692653af5865c1b" name="a9c64e9cfb64c3c5f9692653af5865c1b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a9c64e9cfb64c3c5f9692653af5865c1b">&#9670;&#160;</a></span>bl_free_table_list()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void bl_free_table_list </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Libera as colunas da lista e a tabela auxiliar. </p>
+<p>Imprime <code>MEMÓRIA LIBERADA</code> ao terminar.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Lista a liberar. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section warning"><dt>Aviso</dt><dd>A própria struct <a class="el" href="structlist__tables.html" title="Lista encadeada de colunas (tabelas) de uma tabela-verdade.">list_tables</a> não é liberada; chame <code>free(l)</code> depois, se ela foi alocada com <code>malloc</code>. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00245">245</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a71a3e6a220a1179cb72297c1ddf1e67f" name="a71a3e6a220a1179cb72297c1ddf1e67f"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a71a3e6a220a1179cb72297c1ddf1e67f">&#9670;&#160;</a></span>bl_negate_column()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">struct <a class="el" href="structtable.html">table</a> * bl_negate_column </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>c</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>numero_linhas</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Nega uma coluna, linha a linha. </p>
+<p>O resultado é gravado em <code>l-&gt;aux</code>, sobrescrevendo o resultado anterior.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Lista que contém a coluna. </td></tr>
+    <tr><td class="paramname">c</td><td>Índice da coluna a negar. </td></tr>
+    <tr><td class="paramname">numero_linhas</td><td>Número de linhas da tabela-verdade. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para <code>l-&gt;aux</code> com o resultado.</dd></dl>
+<dl class="section warning"><dt>Aviso</dt><dd>Se o índice não existir na lista, ocorre acesso a ponteiro nulo. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00236">236</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a15d53a550d01a7a986f1e491c70b1537" name="a15d53a550d01a7a986f1e491c70b1537"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a15d53a550d01a7a986f1e491c70b1537">&#9670;&#160;</a></span>bl_numbers_lines()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int bl_numbers_lines </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Retorna o número de linhas da tabela-verdade da lista. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Lista criada com <a class="el" href="bl_8h.html#a74b433286a49b2bb3301ee121926b00f" title="Cria as colunas das variáveis e a tabela auxiliar.">bl_create_tables()</a>. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>2^(<code>l-&gt;quantidade</code>). </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00018">18</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="ae8a1035634bce49b3404d0cc8651c62d" name="ae8a1035634bce49b3404d0cc8651c62d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae8a1035634bce49b3404d0cc8651c62d">&#9670;&#160;</a></span>bl_print_table()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void bl_print_table </td>
+          <td>(</td>
+          <td class="paramtype">int *&#160;</td>
+          <td class="paramname"><em>t</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tamanho</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Imprime uma coluna, um valor por linha, seguida de um separador. </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>Vetor de 0s e 1s. </td></tr>
+    <tr><td class="paramname">tamanho</td><td>Número de elementos a imprimir. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00022">22</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a72596325173bb1c6e2aff6367f94de9b" name="a72596325173bb1c6e2aff6367f94de9b"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a72596325173bb1c6e2aff6367f94de9b">&#9670;&#160;</a></span>bl_print_table_list()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void bl_print_table_list </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>numero_linhas</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Imprime todas as colunas da lista lado a lado. </p>
+<p>Cada linha da saída corresponde a uma linha da tabela-verdade.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Lista a imprimir. </td></tr>
+    <tr><td class="paramname">numero_linhas</td><td>Número de linhas da tabela-verdade. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00080">80</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a01c03f69f7084b3604021c368859b0d7" name="a01c03f69f7084b3604021c368859b0d7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a01c03f69f7084b3604021c368859b0d7">&#9670;&#160;</a></span>bl_relation_tables()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">struct <a class="el" href="structtable.html">table</a> * bl_relation_tables </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>c1</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>c2</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int(*)(int, int)&#160;</td>
+          <td class="paramname"><em>f</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>quantidade_linhas</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Aplica um operador binário a duas colunas, linha a linha. </p>
+<p>O resultado é gravado em <code>l-&gt;aux</code> (e impresso na tela por <a class="el" href="bl_8h.html#ae8a1035634bce49b3404d0cc8651c62d" title="Imprime uma coluna, um valor por linha, seguida de um separador.">bl_print_table()</a>), sobrescrevendo o resultado anterior. Use <a class="el" href="bl_8h.html#ae3ca2a69a90753951102390eaf0dd1d6" title="Copia uma tabela para o final de uma lista.">bl_stored_table()</a> para guardá-lo.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Lista que contém as colunas. </td></tr>
+    <tr><td class="paramname">c1</td><td>Índice da primeira coluna (<code>-1</code> usa <code>l-&gt;aux</code>). </td></tr>
+    <tr><td class="paramname">c2</td><td>Índice da segunda coluna (<code>-1</code> usa <code>l-&gt;aux</code>). </td></tr>
+    <tr><td class="paramname">f</td><td>Operador lógico, por exemplo <a class="el" href="bl_8h.html#a9d53a622999f6aa6a205823530359d38" title="Conjunção (E).">bl_conjunction()</a>. </td></tr>
+    <tr><td class="paramname">quantidade_linhas</td><td>Número de linhas da tabela-verdade. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>Ponteiro para <code>l-&gt;aux</code> com o resultado.</dd></dl>
+<dl class="section warning"><dt>Aviso</dt><dd>Se algum índice não existir na lista, ocorre acesso a ponteiro nulo. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00147">147</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="ae3ca2a69a90753951102390eaf0dd1d6" name="ae3ca2a69a90753951102390eaf0dd1d6"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ae3ca2a69a90753951102390eaf0dd1d6">&#9670;&#160;</a></span>bl_stored_table()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void bl_stored_table </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structtable.html">table</a> *&#160;</td>
+          <td class="paramname"><em>t</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>tamanho</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Copia uma tabela para o final de uma lista. </p>
+<p>Aloca uma nova coluna com o conteúdo de <code>t</code> e a insere em <code>l</code>. O índice da nova coluna é o valor de <code>l-&gt;quantidade</code> antes da inserção.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">t</td><td>Tabela a copiar (por exemplo, o resultado em <code>aux</code>). </td></tr>
+    <tr><td class="paramname">l</td><td>Lista de destino. </td></tr>
+    <tr><td class="paramname">tamanho</td><td>Número de linhas a copiar. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00224">224</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a811fd62fa78d874f4e8c38e59f866460" name="a811fd62fa78d874f4e8c38e59f866460"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a811fd62fa78d874f4e8c38e59f866460">&#9670;&#160;</a></span>implication()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int implication </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>x</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>y</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Implicação (<code>x -&gt; y</code>). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>Antecedente. </td></tr>
+    <tr><td class="paramname">y</td><td>Consequente. </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>0 somente quando <code>x</code> é 1 e <code>y</code> é 0; caso contrário, 1. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00053">53</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="abff81eaa6a1f336394202ba1dc3f1c6d" name="abff81eaa6a1f336394202ba1dc3f1c6d"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#abff81eaa6a1f336394202ba1dc3f1c6d">&#9670;&#160;</a></span>insert_tabela()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">void insert_tabela </td>
+          <td>(</td>
+          <td class="paramtype">struct <a class="el" href="structlist__tables.html">list_tables</a> *&#160;</td>
+          <td class="paramname"><em>l</em>, </td>
+        </tr>
+        <tr>
+          <td class="paramkey"></td>
+          <td></td>
+          <td class="paramtype">struct <a class="el" href="structtable.html">table</a> *&#160;</td>
+          <td class="paramname"><em>t</em>&#160;</td>
+        </tr>
+        <tr>
+          <td></td>
+          <td>)</td>
+          <td></td><td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Insere uma coluna no final da lista. </p>
+<p>Incrementa <code>l-&gt;quantidade</code>. Se a lista estiver vazia, <code>t</code> passa a ser a primeira coluna.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">l</td><td>Lista que receberá a coluna. </td></tr>
+    <tr><td class="paramname">t</td><td>Coluna já alocada, com <code>t-&gt;next</code> igual a <code>NULL</code>. </td></tr>
+  </table>
+  </dd>
+</dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00093">93</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="ad4c66caa1ac1badfb0e4b732d48f173c" name="ad4c66caa1ac1badfb0e4b732d48f173c"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#ad4c66caa1ac1badfb0e4b732d48f173c">&#9670;&#160;</a></span>negation()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int negation </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>x</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Negação (NÃO). </p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">x</td><td>Valor lógico (0 ou 1). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>1 se <code>x</code> for 0; caso contrário, 0. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00029">29</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+<a id="a2fcac70a96ab04bdd5570d50e6970609" name="a2fcac70a96ab04bdd5570d50e6970609"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a2fcac70a96ab04bdd5570d50e6970609">&#9670;&#160;</a></span>potencia()</h2>
+
+<div class="memitem">
+<div class="memproto">
+      <table class="memname">
+        <tr>
+          <td class="memname">int potencia </td>
+          <td>(</td>
+          <td class="paramtype">int&#160;</td>
+          <td class="paramname"><em>n</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+</div><div class="memdoc">
+
+<p>Calcula 2 elevado a <code>n</code>. </p>
+<p>Usada para obter o número de linhas de uma tabela-verdade com <code>n</code> variáveis.</p>
+<dl class="params"><dt>Parâmetros</dt><dd>
+  <table class="params">
+    <tr><td class="paramname">n</td><td>Expoente (número de variáveis). </td></tr>
+  </table>
+  </dd>
+</dl>
+<dl class="section return"><dt>Retorna</dt><dd>2^n. Retorna 1 se <code>n</code> for 0 ou negativo. </dd></dl>
+
+<p class="definition">Definição na linha <a class="el" href="bl_8c_source.html#l00010">10</a> do arquivo <a class="el" href="bl_8c_source.html">bl.c</a>.</p>
+
+</div>
+</div>
+</div><!-- contents -->
+</div><!-- doc-content -->
+<!-- start footer part -->
+<div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
+  <ul>
+    <li class="navelem"><a class="el" href="bl_8c.html">bl.c</a></li>
+    <li class="footer">Gerado por <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.8 </li>
+  </ul>
+</div>
+</body>
+</html>

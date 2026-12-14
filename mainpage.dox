@@ -1,0 +1,115 @@
+/**
+@mainpage BasicLogic - Biblioteca de Lógica Booleana
+
+@section visao Visão geral
+
+Biblioteca em C para montar **tabelas-verdade** e verificar equivalências
+lógicas. Cada coluna da tabela é um vetor de 0s e 1s (struct #table) e as
+colunas ficam encadeadas em uma lista (struct #list_tables). A biblioteca:
+
+- gera as colunas das variáveis para `n` variáveis (2^n linhas);
+- aplica operadores lógicos entre colunas: negação, E, OU, implicação e bicondicional;
+- guarda resultados intermediários em uma segunda lista;
+- imprime e compara colunas linha a linha (`IGUAL` / `DIFERENTE`).
+
+Convenção: `1` é verdadeiro e `0` é falso.
+
+@section arquivos Arquivos
+
+| Arquivo  | Descrição                                           |
+|----------|-----------------------------------------------------|
+| @ref bl.h   | Header: structs e protótipos documentados        |
+| @ref bl.c   | Implementação da biblioteca                      |
+| @ref main.c | Exemplo completo de uso                          |
+
+@section grupos Referência rápida
+
+- **Estruturas:** #table e #list_tables
+- **Utilitários:** potencia(), bl_numbers_lines()
+- **Operadores lógicos:** negation(), bl_conjunction(), bl_disjunction(),
+  implication(), bl_biconditional()
+- **Gerenciamento da lista:** bl_create_tables(), bl_find_table(),
+  insert_tabela(), bl_free_table_list()
+- **Operações sobre tabelas:** bl_relation_tables(), bl_negate_column(),
+  bl_stored_table()
+- **Impressão e comparação:** bl_print_table(), bl_print_table_list(),
+  bl_compare_tables(), bl_compare_tables_choice()
+
+@section tabela Como as colunas são geradas
+
+Para 2 variáveis, bl_create_tables() produz:
+
+| linha | índice 0 | índice 1 |
+|-------|----------|----------|
+| 0     | 1        | 1        |
+| 1     | 1        | 0        |
+| 2     | 0        | 1        |
+| 3     | 0        | 0        |
+
+A primeira coluna tem a primeira metade das linhas em 1 e a segunda em 0; a
+segunda coluna alterna em blocos de um quarto, e assim por diante.
+
+@section uso Fluxo de uso
+
+1. Crie as colunas das variáveis com bl_create_tables().
+2. Obtenha o número de linhas com bl_numbers_lines().
+3. Aplique operadores com bl_relation_tables() ou bl_negate_column(); o
+   resultado fica na tabela auxiliar (@c aux).
+4. Guarde cada resultado intermediário em uma segunda lista com bl_stored_table().
+5. Imprima ou compare com bl_print_table_list(), bl_compare_tables() e
+   bl_compare_tables_choice().
+6. Libere a memória com bl_free_table_list().
+
+@section exemplo Exemplo
+
+@code
+#include <stdlib.h>
+#include "bl.h"
+
+int main(void){
+	struct list_tables *l  = malloc(sizeof(struct list_tables));
+	struct list_tables *l2 = malloc(sizeof(struct list_tables));
+	l->first  = NULL;
+	l2->first = NULL;
+
+	bl_create_tables(l, 3);              // variáveis A, B, C (índices 0, 1, 2)
+	int linhas = bl_numbers_lines(l);    // 8 linhas
+
+	l2->aux = malloc(sizeof(struct table));
+	l2->aux->p = malloc(linhas * sizeof(int));
+
+	struct table *r = bl_relation_tables(l, 0, 1, implication, linhas); // A -> B
+	bl_stored_table(r, l2, linhas);                                     // guarda em l2
+
+	bl_print_table_list(l2, linhas);
+
+	bl_free_table_list(l);
+	bl_free_table_list(l2);
+	free(l);
+	free(l2);
+	return 0;
+}
+@endcode
+
+O programa completo está em @ref main.c (veja também a página de exemplos).
+
+@section cuidados Cuidados
+
+@warning Inicialize `first` com `NULL` em toda lista alocada com `malloc`.
+
+@warning O resultado de bl_relation_tables() e bl_negate_column() fica em
+@c aux e é sobrescrito pela operação seguinte. Use bl_stored_table() para guardá-lo.
+
+@warning Os índices passados às funções devem existir na lista; um índice
+inexistente causa acesso a ponteiro nulo.
+
+@warning bl_free_table_list() não libera a struct #list_tables em si: chame
+`free(l)` depois.
+
+@section compilar Compilação
+
+@code
+gcc -c bl.c -o bl.o
+gcc main.c bl.o -o programa
+@endcode
+*/
