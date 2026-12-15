@@ -10,25 +10,18 @@
 #ifndef BL_H
 #define BL_H
 
-/**
- * @brief Uma coluna da tabela-verdade.
- */
+
 struct table {
-	int index;          /**< Identificador da coluna na lista (`-1` para a tabela auxiliar). */
-	int *p;             /**< Vetor de 0s e 1s, com uma posição por linha da tabela-verdade. */
-	struct table *next; /**< Próxima coluna da lista, ou `NULL` se for a última. */
+	int index;          
+	int *p;             
+	struct table *next; 
 };
 
-/**
- * @brief Lista encadeada de colunas (tabelas) de uma tabela-verdade.
- *
- * @warning Ao alocar a lista com `malloc`, inicialize `first` com `NULL`
- * antes de usá-la.
- */
+
 struct list_tables {
-	unsigned int quantidade; /**< Número de colunas atualmente na lista. */
-	struct table *first;     /**< Primeira coluna da lista, ou `NULL` se vazia. */
-	struct table *aux;       /**< Tabela auxiliar que recebe o resultado das operações. */
+	unsigned int quantidade; 
+	struct table *first;     
+	struct table *aux;       
 };
 
 /** @name Utilitários

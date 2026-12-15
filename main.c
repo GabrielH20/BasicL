@@ -79,7 +79,6 @@ int main(void){
 	bl_print_table_list(l2,l_p);
 
 	bl_compare_tables(l2,l_p);
-	bl_compare_tables_choice(l2,0,3,l_p);
 
 	bl_free_table_list(l);
 	bl_free_table_list(l2);

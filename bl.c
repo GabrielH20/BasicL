@@ -229,7 +229,6 @@ void bl_stored_table(struct table * t, struct list_tables * l,int tamanho){
 	for (int i = 0; i<tamanho;i++){
 		p->p[i] = t->p[i];
 	}
-
 	insert_tabela(l,p);
 }
 
