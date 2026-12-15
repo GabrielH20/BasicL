@@ -34,7 +34,7 @@ Para usar a biblioteca em outro projeto, inclua `#include "bl.h"` e linke com o 
 
 A documentação é gerada pelo Doxygen a partir dos comentários do código e fica versionada na pasta `docs/`.
 
-**Ver online:** com o GitHub Pages ativo, a documentação fica em <https://gabrielh20.github.io/BasicLogic/>.
+**Ver online:** com o GitHub Pages ativo, a documentação fica em <https://gabrielh20.github.io/BasicL/>.
 
 **Ver localmente:** baixe o repositório e abra o arquivo `docs/index.html` no navegador.
 
@@ -76,7 +76,7 @@ O HTML é gravado em `docs/`.
 | | `bl_compare_tables(l, tamanho)` | Compara todas as colunas, linha a linha |
 | | `bl_compare_tables_choice(l, c1, c2, linhas)` | Compara duas colunas escolhidas |
 
-Parâmetros, valores de retorno e avisos de cada função estão na [documentação completa](https://gabrielh20.github.io/BasicLogic/bl_8h.html).
+Parâmetros, valores de retorno e avisos de cada função estão na [documentação completa](https://gabrielh20.github.io/BasicL/bl_8h.html).
 
 ## Como as colunas são geradas
 
