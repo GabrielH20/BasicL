@@ -2,7 +2,7 @@
 
 Biblioteca em C para montar **tabelas-verdade** e verificar equivalências lógicas. Cada coluna da tabela é um vetor de 0s e 1s, e as colunas ficam encadeadas em uma lista. A biblioteca gera as colunas das variáveis, aplica operadores lógicos entre elas, guarda resultados intermediários e compara colunas linha a linha.
 
-> 📖 **Documentação completa (Doxygen):** <https://gabrielh20.github.io/BasicLogic/>
+> 📖 **Documentação completa (Doxygen):** <https://gabrielh20.github.io/BasicL/>
 >
 > Este README é um resumo da documentação gerada pelo Doxygen a partir dos comentários de [`bl.h`](bl.h).
 
